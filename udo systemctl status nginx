@@ -1,0 +1,22 @@
+[0;1;32m●[0m nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (]8;;file://srv946071/usr/lib/systemd/system/nginx.service\/usr/lib/systemd/system/nginx.service]8;;\; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Thu 2025-08-07 01:34:11 UTC; 28min ago
+ Invocation: 284c25418543416cacd9bce85a2b13c8
+       Docs: ]8;;man:nginx(8)\man:nginx(8)]8;;\
+    Process: 4812 ExecReload=/usr/sbin/nginx -g daemon on; master_process on; -s reload (code=exited, status=0/SUCCESS)
+   Main PID: 965 (nginx)
+      Tasks: 2[0;38;5;245m (limit: 4647)[0m
+     Memory: 4.3M (peak: 7.2M)
+        CPU: 61ms
+     CGroup: /system.slice/nginx.service
+             ├─[0;38;5;245m 965 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"[0m
+             └─[0;38;5;245m4813 "nginx: worker process"[0m
+
+Aug 07 01:34:11 srv946071 systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Aug 07 01:34:11 srv946071 systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+Aug 07 01:54:30 srv946071 systemd[1]: Reloading nginx.service - A high performance web server and a reverse proxy server...
+Aug 07 01:54:30 srv946071 nginx[4090]: 2025/08/07 01:54:30 [notice] 4090#4090: signal process started
+Aug 07 01:54:30 srv946071 systemd[1]: Reloaded nginx.service - A high performance web server and a reverse proxy server.
+Aug 07 01:58:16 srv946071 systemd[1]: Reloading nginx.service - A high performance web server and a reverse proxy server...
+Aug 07 01:58:16 srv946071 nginx[4812]: 2025/08/07 01:58:16 [notice] 4812#4812: signal process started
+Aug 07 01:58:16 srv946071 systemd[1]: Reloaded nginx.service - A high performance web server and a reverse proxy server.
